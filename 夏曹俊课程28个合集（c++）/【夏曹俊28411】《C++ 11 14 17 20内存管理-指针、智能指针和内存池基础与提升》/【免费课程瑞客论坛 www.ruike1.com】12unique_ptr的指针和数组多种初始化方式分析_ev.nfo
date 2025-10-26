@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--created on 2025-10-25 08:29:53 by tinyMediaManager 5.1.8 for JELLYFIN-->
+<episodedetails>
+  <title>【免费课程瑞客论坛 www ruik com】12unique ptr的指针和数组多种初始化方式分析 ev</title>
+  <originaltitle/>
+  <showtitle>【夏曹俊28411】《C++ 11 14 17 20内存管理 指针、智能指针和内存池基础与提升》</showtitle>
+  <season>-1</season>
+  <episode>-1</episode>
+  <id/>
+  <ratings/>
+  <userrating>0</userrating>
+  <plot/>
+  <runtime>10</runtime>
+  <mpaa/>
+  <premiered/>
+  <aired/>
+  <watched>false</watched>
+  <playcount>0</playcount>
+  <dateadded>2025-10-25 08:19:31</dateadded>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <aspect>1.78</aspect>
+        <width>1920</width>
+        <height>1080</height>
+        <durationinseconds>659</durationinseconds>
+      </video>
+      <audio>
+        <codec>AAC</codec>
+        <language/>
+        <channels>2</channels>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+  <epbookmark/>
+  <code/>
+  <!--tinyMediaManager meta data-->
+  <source>UNKNOWN</source>
+  <edition>NONE</edition>
+  <original_filename>【免费课程瑞客论坛 www.ruike1.com】12unique_ptr的指针和数组多种初始化方式分析_ev.mp4</original_filename>
+  <user_note/>
+  <episode_groups/>
+</episodedetails>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--created on 2025-10-25 08:29:54 by tinyMediaManager 5.1.8 for JELLYFIN-->
+<episodedetails>
+  <title>5 学习引导和章节介绍必看【微 信 号 itcodeba 】【综合 网站 dashendao com】</title>
+  <originaltitle/>
+  <showtitle>【夏曹俊24960】C++音视频实战 FFmpeg基础到工程 多路H265监控录放开发</showtitle>
+  <season>1</season>
+  <episode>1</episode>
+  <id/>
+  <ratings/>
+  <userrating>0</userrating>
+  <plot/>
+  <runtime>11</runtime>
+  <mpaa/>
+  <premiered/>
+  <aired/>
+  <watched>false</watched>
+  <playcount>0</playcount>
+  <dateadded>2025-10-25 08:19:31</dateadded>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <aspect>1.78</aspect>
+        <width>1920</width>
+        <height>1080</height>
+        <durationinseconds>679</durationinseconds>
+      </video>
+      <audio>
+        <codec>AAC</codec>
+        <language/>
+        <channels>2</channels>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+  <epbookmark/>
+  <code/>
+  <!--tinyMediaManager meta data-->
+  <source>UNKNOWN</source>
+  <edition>NONE</edition>
+  <original_filename>5-1 学习引导和章节介绍必看【微 信 号 itcodeba 】【综合 网站 dashendao.com】.mp4</original_filename>
+  <user_note/>
+  <episode_groups>
+    <group episode="1" id="AIRED" name="" season="1"/>
+  </episode_groups>
+</episodedetails>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--created on 2025-10-25 08:29:59 by tinyMediaManager 5.1.8 for JELLYFIN-->
+<episodedetails>
+  <title>【免费课程瑞客论坛 www ruik com】7、 766 托普利茨矩阵 ev</title>
+  <originaltitle/>
+  <showtitle>【夏曹俊18440】算法设计与编程实践 基于leetcode的企业真题库</showtitle>
+  <season>7</season>
+  <episode>66</episode>
+  <id/>
+  <ratings/>
+  <userrating>0</userrating>
+  <plot/>
+  <runtime>1</runtime>
+  <mpaa/>
+  <premiered/>
+  <aired/>
+  <watched>false</watched>
+  <playcount>0</playcount>
+  <dateadded>2025-10-25 08:19:31</dateadded>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <aspect>1.78</aspect>
+        <width>1920</width>
+        <height>1080</height>
+        <durationinseconds>119</durationinseconds>
+      </video>
+      <audio>
+        <codec>AAC</codec>
+        <language/>
+        <channels>2</channels>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+  <epbookmark/>
+  <code/>
+  <!--tinyMediaManager meta data-->
+  <source>UNKNOWN</source>
+  <edition>NONE</edition>
+  <original_filename>【免费课程瑞客论坛 www.ruike1.com】7-180、[766] 托普利茨矩阵_ev.mp4</original_filename>
+  <user_note/>
+  <episode_groups>
+    <group episode="66" id="AIRED" name="" season="7"/>
+  </episode_groups>
+</episodedetails>

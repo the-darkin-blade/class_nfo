@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<!--created on 2025-10-25 08:30:09 by tinyMediaManager 5.1.8 for JELLYFIN-->
+<episodedetails>
+  <title>【免费课程瑞客论坛 www ruik com】8、完成XController中的编码封装推流模块初始化 ev ev</title>
+  <originaltitle/>
+  <showtitle>【夏曹俊10840】C++编程FFMpegSDK美颜直播推流实战 基于qt5，opencv视频课程</showtitle>
+  <season>-1</season>
+  <episode>-1</episode>
+  <id/>
+  <ratings/>
+  <userrating>0</userrating>
+  <plot/>
+  <runtime>17</runtime>
+  <mpaa/>
+  <premiered/>
+  <aired/>
+  <watched>false</watched>
+  <playcount>0</playcount>
+  <dateadded>2025-10-25 08:19:30</dateadded>
+  <fileinfo>
+    <streamdetails>
+      <video>
+        <codec>h264</codec>
+        <aspect>1.78</aspect>
+        <width>1280</width>
+        <height>720</height>
+        <durationinseconds>1044</durationinseconds>
+      </video>
+      <audio>
+        <codec>AAC</codec>
+        <language/>
+        <channels>2</channels>
+      </audio>
+    </streamdetails>
+  </fileinfo>
+  <epbookmark/>
+  <code/>
+  <!--tinyMediaManager meta data-->
+  <source>UNKNOWN</source>
+  <edition>NONE</edition>
+  <original_filename>【免费课程瑞客论坛 www.ruike1.com】8-07、完成XController中的编码封装推流模块初始化_ev_ev.mp4</original_filename>
+  <user_note/>
+  <episode_groups/>
+</episodedetails>
